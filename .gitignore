@@ -1,0 +1,17 @@
+# Arquivos compilados
+*.class
+bin/
+out/
+target/
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
